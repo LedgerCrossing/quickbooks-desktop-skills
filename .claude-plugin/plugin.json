@@ -11,7 +11,7 @@
   "homepage": "https://ledgercrossing.com/?utm_source=ai-directory-claude&utm_medium=referral&utm_content=plugin",
   "license": "LicenseRef-LedgerCrossing-Skills",
   "keywords": ["quickbooks desktop", "quickbooks", "reconcile", "bookkeeping", "month-end close", "accounts receivable", "overdue invoices", "accounting"],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://ledgercrossing.com/connect-claude-to-quickbooks-desktop",
   "supportUrl": "https://ledgercrossing.com/support",
   "privacyPolicyUrl": "https://ledgercrossing.com/privacy",
