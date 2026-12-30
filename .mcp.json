@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ledgercrossing": {
+      "type": "http",
+      "url": "https://connect.ledgercrossing.com/mcp"
+    }
+  }
+}

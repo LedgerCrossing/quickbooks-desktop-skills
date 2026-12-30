@@ -1,0 +1,19 @@
+{
+  "name": "ledgercrossing",
+  "displayName": "LedgerCrossing Skills for QuickBooks Desktop",
+  "version": "1.0.0",
+  "description": "Three free skills for QuickBooks Desktop: find what's off before you reconcile a bank or credit card account, review the month before you close it, and see which customers to chase first about overdue invoices. The skills are free. They need LedgerCrossing and LedgerCrossing Remote, which are paid, and QuickBooks Desktop Pro, Premier or Enterprise on Windows. Not for QuickBooks Online.",
+  "author": {
+    "name": "LedgerCrossing",
+    "email": "support@ledgercrossing.com",
+    "url": "https://ledgercrossing.com"
+  },
+  "homepage": "https://ledgercrossing.com/?utm_source=ai-directory-claude&utm_medium=referral&utm_content=plugin",
+  "license": "LicenseRef-LedgerCrossing-Skills",
+  "keywords": ["quickbooks desktop", "quickbooks", "reconcile", "bookkeeping", "month-end close", "accounts receivable", "overdue invoices", "accounting"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://ledgercrossing.com/connect-claude-to-quickbooks-desktop",
+  "supportUrl": "https://ledgercrossing.com/support",
+  "privacyPolicyUrl": "https://ledgercrossing.com/privacy",
+  "termsOfServiceUrl": "https://ledgercrossing.com/license"
+}
